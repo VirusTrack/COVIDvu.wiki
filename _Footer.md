@@ -1,1 +1,1 @@
-&#169; 2020 the COVIDvu contributors.  https://github.com/pr3d4t0r/COVIDvu/blob/master/LICENSE.txt
+&#169; 2020 the COVIDvu Contributors team.  https://github.com/pr3d4t0r/COVIDvu/blob/master/LICENSE.txt
